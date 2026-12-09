@@ -31,3 +31,11 @@ npm test
 测试使用原创样例和独立的逐毫秒核对模型。接下来的用户验证要记录第一次核对所用时间、用户找到的正确异常，以及哪些提示会让用户不必要地返工。
 
 格式参考 [美国国会图书馆 SubRip 说明](https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml) 和 [W3C WebVTT 规范](https://www.w3.org/TR/webvtt1/)。
+
+## License / 开源与商业双协议
+
+Copyright (c) 2026 **中山万木生光人工智能科技有限公司** (Zhongshan Wanmu Shengguang AI Technology Co., Ltd.).
+
+本项目采用 **AGPL-3.0-only + 商业授权（Commercial License）** 双协议发布：
+- **开源协议**：遵循 [`AGPL-3.0-only`](LICENSE)（如需将本项目或修改版本用于网络服务 / SaaS，须遵守 AGPL-3.0-only 第 13 条源码披露义务）。
+- **商业授权**：如需闭源集成、私有 SaaS 托管、OEM/白标分发或企业级 SLA，请查看 [`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md)，并通过官网 https://zeyuan-xinyi.com/ 或邮箱 `18025672068@163.com` 联系获取商业授权。
